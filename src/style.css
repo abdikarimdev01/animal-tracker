@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --color-ink: #22261F;
+  --color-ink-soft: #545A4D;
+  --color-paper: #FAF8F2;
+  --color-paper-dim: #F0EDE2;
+  --color-line: #E2DECD;
+
+  --color-pasture: #2F6F5A;
+  --color-pasture-dark: #21503F;
+  --color-pasture-light: #E1EEE7;
+
+  --color-tag: #2F6F5A;
+  --color-tag-bg: #E1EEE7;
+
+  --color-danger: #B3432F;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background-color: var(--color-pasture-light);
+}
+
+input, select, textarea, button {
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+button {
+  cursor: pointer;
+}
